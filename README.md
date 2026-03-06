@@ -1,7 +1,5 @@
 # useful_apps
 
----
-
 ## FOR QA
 - [Pika](https://github.com/superhighfives/pika)
   - 色を抽出して比較できる
